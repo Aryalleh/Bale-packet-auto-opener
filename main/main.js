@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// Copyright (c) 2026 Aryalleh (https://github.com/Aryalleh)
+// Required Notice: keep this header in all copies. Noncommercial use only; see LICENSE and NOTICE. [id: af8c9b65-43ab-4fd8-a44b-53c1ee44f3c6]
 // Set to keep track of clicked buttons
 const clickedButtons = new Set();
 
